@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Dashboard</title>
+
+    <style>
+
+        body {
+            font-family: Arial, sans-serif;
+            margin: 8px;
+            background-color: #f4f4f4;
+        }
+
+        h2 {
+            color: #222;
+            margin-bottom: 20px;
+        }
+
+        /* Main Dashboard Container */
+        .container {
+            background-color: #263548;
+            padding: 65px 20px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        /* Common Course Box */
+        .course {
+            height: 110px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        /* Individual Box Colors */
+        .cse {
+            background-color: #2864e8;
+        }
+
+        .ece {
+            background-color: #079b70;
+        }
+
+        .it {
+            background-color: #e47b00;
+        }
+
+        .ai {
+            background-color: #7839e8;
+        }
+
+        .cyber {
+            background-color: #df2049;
+            width: 48%;
+            justify-self: center;
+        }
+
+        .ds {
+            background-color: #1194b2;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .cyber {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                grid-template-columns: 1fr;
+            }
+
+            .cyber {
+                width: 100%;
+            }
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h2>Course Dashboard</h2>
+
+    <div class="container">
+
+        <div class="course cse">CSE</div>
+
+        <div class="course ece">ECE</div>
+
+        <div class="course it">IT</div>
+
+        <div class="course ai">AI</div>
+
+        <div class="course cyber">CYBER SECURITY</div>
+
+        <div class="course ds">DATA SCIENCE</div>
+
+    </div>
+
+</body>
+</html>
+
